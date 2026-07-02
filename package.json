@@ -1,0 +1,9 @@
+{
+  "name": "vr-flying-game",
+  "version": "1.0.0",
+  "description": "A Three.js WebXR flying game - fly through rings to score points, works on desktop and VR headsets.",
+  "scripts": {
+    "start": "npx http-server -p 8080 -c-1"
+  },
+  "license": "MIT"
+}

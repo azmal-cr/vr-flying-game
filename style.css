@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  color: #fff;
+  z-index: 10;
+  font-size: 20px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+  display: none;
+}
+
+#hud.visible {
+  display: block;
+}
+
+#score {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+#speed {
+  font-size: 14px;
+  color: #6bc7ff;
+}
+
+#startScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at center, #1e2a4a 0%, #0a0e1a 100%);
+  color: #fff;
+  padding: 20px;
+}
+
+#startScreen h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+#startScreen p {
+  font-size: 16px;
+  color: #b8c4e0;
+  margin-bottom: 10px;
+  max-width: 500px;
+  line-height: 1.5;
+}
+
+#startScreen .controls {
+  font-size: 14px;
+  margin: 16px 0 28px;
+  background: rgba(255,255,255,0.06);
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+
+#startBtn {
+  padding: 14px 36px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff6b6b, #ff8787);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+#startBtn:hover {
+  transform: scale(1.05);
+}
+
+#vrButtonContainer {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+}
+
+#vrButtonContainer button {
+  padding: 10px 24px !important;
+  border-radius: 24px !important;
+  background: rgba(0,0,0,0.6) !important;
+  border: 1px solid #6bc7ff !important;
+  color: #fff !important;
+  font-weight: bold;
+}

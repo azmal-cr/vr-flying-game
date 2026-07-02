@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VR Flying Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <div id="score">Score: 0</div>
+    <div id="speed">Speed: 0</div>
+  </div>
+
+  <div id="startScreen">
+    <h1>✈️ VR Flying Game</h1>
+    <p>Fly through the glowing rings to score points.</p>
+    <p class="controls">
+      <strong>Desktop:</strong> W/S = pitch up/down &nbsp;|&nbsp; A/D = roll &nbsp;|&nbsp; Shift = boost<br>
+      <strong>VR:</strong> Click "Enter VR" below and use your headset to look around. Right controller trigger = boost.
+    </p>
+    <button id="startBtn">Start Flying</button>
+  </div>
+
+  <div id="vrButtonContainer"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
